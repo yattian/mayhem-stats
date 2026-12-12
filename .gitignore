@@ -1,0 +1,9 @@
+node_modules/
+data/
+.env
+.version.json
+.playwright-mcp/
+dist/
+settings.json
+log.txt
+*.log

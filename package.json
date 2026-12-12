@@ -1,0 +1,23 @@
+{
+  "name": "aram-mayhem-stats",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local dashboard for ARAM: Mayhem stats, imported from the League client",
+  "scripts": {
+    "start": "node server.js",
+    "import": "node import.js",
+    "watch": "node main.js",
+    "local": "node main.js --local",
+    "build": "node scripts/build.mjs",
+    "build-portable": "node scripts/build-portable.mjs",
+    "install-app": "node scripts/install-app.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "rcedit": "^5.0.2"
+  }
+}
